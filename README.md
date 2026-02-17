@@ -50,47 +50,6 @@
 
 ---
 
-## 📁 Project Structure
-
-```
-portofolio/
-├── app/
-│   ├── layout.tsx          # Root layout with providers
-│   ├── page.tsx            # Home page
-│   ├── globals.css         # Global styles & CSS variables
-│   ├── portfolio/          # Portfolio page
-│   ├── products/           # Products showcase
-│   ├── experience/         # Work experience
-│   ├── education/          # Education timeline
-│   ├── library/            # Books & resources
-│   ├── roadmap/            # Goal tracking
-│   ├── certifications/     # Certifications
-│   ├── contact/            # Contact form
-│   ├── sitemap.ts          # SEO sitemap
-│   └── robots.ts           # SEO robots.txt
-├── components/
-│   ├── navbar.tsx          # Navigation bar
-│   ├── hero.tsx            # Hero section
-│   ├── footer.tsx          # Footer component
-│   ├── timeline.tsx        # Roadmap timeline
-│   ├── contact-form.tsx    # Contact form
-│   ├── theme-toggle.tsx    # Theme switcher
-│   └── ui/                 # Reusable UI components
-│       ├── button.tsx
-│       ├── card.tsx
-│       └── badge.tsx
-├── lib/
-│   ├── utils.ts            # Utility functions
-│   └── data.ts             # Mock data
-├── public/                 # Static assets
-├── next.config.ts          # Next.js configuration
-├── tailwind.config.ts      # Tailwind configuration
-├── tsconfig.json           # TypeScript configuration
-└── package.json            # Dependencies
-```
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
